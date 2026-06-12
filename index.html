@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EcoChain: conectando alimentos, transformando vidas.">
+  <title>EcoChain | Agrinho 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Barlow+Condensed:wght@600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cabeçalho principal -->
+  <header class="topo">
+    <div class="marca" aria-label="EcoChain">
+      <button class="marca-simbolo-botao demo-inativa" type="button" data-demo-toggle aria-label="Ativar demonstração" title="Ativar demonstração">
+        <svg class="marca-simbolo" viewBox="0 0 136 88" aria-hidden="true">
+          <defs>
+            <linearGradient id="eloVerde" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0" stop-color="#a7de38" />
+              <stop offset="1" stop-color="#59a91f" />
+            </linearGradient>
+            <linearGradient id="folhaVerde" x1="0" x2="1" y1="1" y2="0">
+              <stop offset="0" stop-color="#54aa1e" />
+              <stop offset="1" stop-color="#a9df3b" />
+            </linearGradient>
+          </defs>
+          <g class="corrente-marca">
+            <path class="elo elo-esquerdo" d="M67 39 54 26a17 17 0 0 0-24 0L14 42a17 17 0 0 0 24 24l17-17" />
+            <path class="elo elo-direito" d="m56 50 13 13a17 17 0 0 0 24 0l16-16a17 17 0 0 0-24-24L68 40" />
+            <path class="ponte-elo" d="m45 59 25-25" />
+          </g>
+          <g class="folha-marca">
+            <path class="folha-corpo" d="M55 51C41 27 47 8 76 1c2 28-6 44-21 50Z" />
+            <path class="folha-nervura" d="M54 54C59 32 66 16 75 5M57 42l-11-8M61 32l-10-7M66 22l-9-5M58 43l13-11M62 33l12-11M67 22l8-8" />
+          </g>
+        </svg>
+      </button>
+
+      <span class="marca-divisor" aria-hidden="true"></span>
+
+      <span class="marca-texto">
+        <strong><span>Eco</span>Chain</strong>
+        <small>Conectando alimentos, transformando vidas.</small>
+      </span>
+    </div>
+
+    <p class="slogan-topo">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M5 14c1-7 6-9 14-9-1 8-5 13-12 13" />
+        <path d="M5 20c2-6 6-9 11-12" />
+      </svg>
+      Juntos contra o desperdício
+    </p>
+  </header>
+
+  <main class="conteudo">
+    <!-- Menu de navegação -->
+    <nav class="menu-abas" aria-label="Navegação principal">
+      <a class="aba ativa" href="#inicio" data-aba="inicio" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m3 11 9-8 9 8" />
+          <path d="M5 10v10h14V10M9 20v-6h6v6" />
+        </svg>
+        <span>Início</span>
+      </a>
+
+      <a class="aba" href="#doadores" data-aba="doadores">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="9" cy="8" r="3" />
+          <path d="M3 20c0-3 2.3-5 6-5s6 2 6 5M16 11a3 3 0 1 0 0-6M16 15c3 0 5 1.8 5 4.5" />
+        </svg>
+        <span>Doadores</span>
+      </a>
+
+      <a class="aba" href="#destinos" data-aba="destinos">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 21s7-5.1 7-12a7 7 0 1 0-14 0c0 6.9 7 12 7 12Z" />
+          <circle cx="12" cy="9" r="2.3" />
+        </svg>
+        <span>Pontos de Destino</span>
+      </a>
+
+      <a class="aba aba-doacao" href="#doacao" data-aba="doacao">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <g class="folha-doacao">
+            <path d="M12.2 9.2C12.3 5 14.6 2.8 19 2.5c-.2 4.2-2.4 6.5-6.5 6.8" />
+            <path d="M11.7 10c1.4-2.6 3.3-4.4 5.7-5.5" />
+          </g>
+          <path class="mao-doacao" d="M3 15.2h3.2l2.2-2.1c.6-.6 1.3-.9 2.1-.9h3.3c.8 0 1.4.6 1.4 1.4s-.6 1.4-1.4 1.4h-2.3" />
+          <path class="mao-doacao" d="m14.5 14.3 3.9-2c.8-.4 1.7-.1 2.1.6.4.7.2 1.6-.5 2.1l-5.5 3.6c-.7.5-1.5.7-2.3.7H6.1L3 18.1" />
+          <path class="brilho-doacao" d="M8 6.7v2M7 7.7h2" />
+        </svg>
+        <span>Doação</span>
+      </a>
+
+      <a class="aba" href="#relatorio" data-aba="relatorio">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 20V10h4v10M10 20V4h4v16M16 20V7h4v13M2 20h20" />
+        </svg>
+        <span>Relatório</span>
+      </a>
+    </nav>
+
+    <!-- Aba Início -->
+    <section class="secao-aba secao-aba-ativa" id="section-inicio" data-secao="inicio">
+      <section class="carrossel" aria-label="Destaques EcoChain">
+        <article class="slide ativo" style="--imagem: url('assets/images/hero-planeta.png')">
+          <div class="slide-conteudo">
+            <h1><span>Eco</span>Chain</h1>
+            <p>Redistribuição inteligente de alimentos próximos do vencimento para reduzir desperdício, apoiar famílias e proteger o meio ambiente.</p>
+            <div class="acoes">
+              <a class="botao botao-principal" href="#saiba-mais" data-abrir-modal>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 14c1-7 6-9 14-9-1 8-5 13-12 13" /><path d="M5 20c2-6 6-9 11-12" /></svg>
+                Saiba mais
+              </a>
+              <a class="botao botao-secundario" href="#saiba-mais" data-abrir-modal>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="m10 8 6 4-6 4Z" /></svg>
+                Como funciona
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="slide" style="--imagem: url('assets/images/hero-alimentos.png')">
+          <div class="slide-conteudo">
+            <p class="slide-etiqueta">Alimentos que encontram destinos</p>
+            <h2>Doe hoje.<br><span>Transforme amanhã.</span></h2>
+            <p>Cadastre alimentos disponíveis e ajude a criar uma corrente de cuidado que chega a quem mais precisa.</p>
+            <div class="acoes">
+              <a class="botao botao-principal" href="#doacao">Fazer doação</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="slide" style="--imagem: url('assets/images/hero-comunidade.png')">
+          <div class="slide-conteudo">
+            <p class="slide-etiqueta">Uma rede que gera impacto</p>
+            <h2>Conexões que<br><span>alimentam vidas.</span></h2>
+            <p>Acompanhe os resultados das doações e descubra como pequenas ações fortalecem toda a comunidade.</p>
+            <div class="acoes">
+              <a class="botao botao-principal" href="#relatorio">Ver relatório</a>
+            </div>
+          </div>
+        </article>
+
+        <button class="controle controle-anterior" type="button" aria-label="Slide anterior">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
+        </button>
+        <button class="controle controle-proximo" type="button" aria-label="Próximo slide">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+        </button>
+
+        <div class="indicadores" aria-label="Selecionar destaque">
+          <button class="indicador ativo" type="button" aria-label="Exibir slide 1" aria-current="true"></button>
+          <button class="indicador" type="button" aria-label="Exibir slide 2"></button>
+          <button class="indicador" type="button" aria-label="Exibir slide 3"></button>
+        </div>
+      </section>
+
+      <!-- Indicadores de impacto -->
+      <section class="impacto-home" id="impacto" aria-labelledby="titulo-impacto">
+        <div class="cabecalho-secao">
+          <div>
+            <p class="secao-etiqueta">Impacto em tempo real</p>
+            <h2 id="titulo-impacto">Resultados que alimentam mudanças</h2>
+          </div>
+          <p>Indicadores atualizados conforme novas doações avançam pela nossa rede de redistribuição.</p>
+        </div>
+
+        <div class="grade-indicadores">
+          <article class="card-indicador card-indicador-destaque">
+            <span class="icone-indicador">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 7h12M5 7l1 13h12l1-13M9 7V4h6v3M9 11v5M12 11v5M15 11v5" />
+              </svg>
+            </span>
+            <div>
+              <strong><span data-metrica="alimentosSalvos">0</span> <small>kg</small></strong>
+              <h3>Alimentos salvos</h3>
+              <p>Produtos redirecionados antes do vencimento.</p>
+            </div>
+          </article>
+
+        <article class="card-indicador">
+          <span class="icone-indicador">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 21s-7-4.3-7-10a4 4 0 0 1 7-2.7A4 4 0 0 1 19 11c0 5.7-7 10-7 10Z" />
+            </svg>
+          </span>
+          <div>
+            <strong data-metrica="pessoasAlcancadas">0</strong>
+            <h3>Pessoas alcançadas</h3>
+            <p>Capacidade total de atendimento dos pontos de destino cadastrados na rede EcoChain.</p>
+          </div>
+        </article>
+
+        <article class="card-indicador">
+          <span class="icone-indicador">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="9" cy="8" r="3" />
+              <path d="M3 20c0-3 2.3-5 6-5s6 2 6 5M16 11a3 3 0 1 0 0-6M16 15c3 0 5 1.8 5 4.5" />
+            </svg>
+          </span>
+          <div>
+            <strong data-metrica="doadoresCadastrados">0</strong>
+            <h3>Doadores cadastrados</h3>
+            <p>Pessoas e empresas conectadas à iniciativa.</p>
+          </div>
+        </article>
+
+        <article class="card-indicador">
+          <span class="icone-indicador">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 21s7-5.1 7-12a7 7 0 1 0-14 0c0 6.9 7 12 7 12Z" />
+              <circle cx="12" cy="9" r="2.3" />
+            </svg>
+          </span>
+          <div>
+            <strong data-metrica="pontosDestino">0</strong>
+            <h3>Pontos de destino</h3>
+            <p>Locais preparados para receber alimentos.</p>
+          </div>
+        </article>
+
+        <article class="card-indicador">
+          <span class="icone-indicador">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 13c1-7 6-9 14-9-1 8-5 13-12 13" />
+              <path d="M5 20c2-6 6-9 11-12" />
+            </svg>
+          </span>
+          <div>
+            <strong data-metrica="doacoesProcessadas">0</strong>
+            <h3>Doações processadas</h3>
+            <p>Entregas realizadas com destino responsável.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="faixa-indicadores">
+        <div>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 7v5c0 4.5 3.3 7.7 8 9 4.7-1.3 8-4.5 8-9V7Z" /><path d="m9 12 2 2 4-4" /></svg>
+          <span><strong data-metrica="itensAtencao">0</strong> itens em atenção por validade expirada</span>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z" /><path d="M12 7v5l3 2" /></svg>
+          <span>Última atualização: <strong data-metrica="ultimaAtualizacao">agora</strong></span>
+        </div>
+      </div>
+    </section>
+
+      <section class="espaco-projeto" aria-labelledby="titulo-fluxo-home">
+        <div>
+          <p class="secao-etiqueta">Fluxo da plataforma</p>
+          <h2 id="titulo-fluxo-home">Como o EcoChain funciona</h2>
+          <p>O sistema simula uma jornada simples e explicável para conectar excedentes de alimentos a pontos de destino, mantendo cada decisão visível no relatório.</p>
+        </div>
+
+        <ol class="fluxo-home" aria-label="Fluxo simplificado do EcoChain">
+          <li><span>Doador</span></li>
+          <li><span>Cadastro</span></li>
+          <li><span>Classificação</span></li>
+          <li><span>Redistribuição</span></li>
+          <li><span>Ponto de destino</span></li>
+          <li><span>Relatório de impacto</span></li>
+        </ol>
+      </section>
+    </section>
+
+    <!-- Aba Doadores -->
+    <section class="secao-aba" id="section-doadores" data-secao="doadores" hidden>
+      <header class="cabecalho-pagina">
+        <p class="secao-etiqueta">Rede de parceiros</p>
+        <h1>Cadastro de doadores</h1>
+        <p>Registre mercados, produtores e outros parceiros. Antes de cadastrar alimentos, selecione qual doador está realizando a entrega.</p>
+      </header>
+
+      <!-- Formulário responsável por cadastrar um doador por vez. -->
+      <section class="painel painel-formulario" aria-labelledby="titulo-formulario-doador">
+        <div class="painel-titulo">
+          <div>
+            <p class="secao-etiqueta">Novo parceiro</p>
+            <h2 id="titulo-formulario-doador">Dados do doador</h2>
+          </div>
+          <span>Todos os campos são obrigatórios</span>
+        </div>
+
+        <form class="formulario-cadastro formulario-doador" id="form-doador">
+          <label>
+            <span>Nome da instituição</span>
+            <input id="nome-doador" name="nomeDoador" type="text" list="lista-nomes-doadores" placeholder="Ex.: Mercado Central" required>
+          </label>
+          <label>
+            <span>Tipo do doador</span>
+            <select id="tipo-doador" name="tipoDoador" required>
+              <option value="">Selecione o tipo</option>
+              <option>Mercado</option>
+              <option>Supermercado</option>
+              <option>Açougue</option>
+              <option>Padaria</option>
+              <option>Restaurante</option>
+              <option>Lanchonete</option>
+              <option>Produtor rural</option>
+              <option>Feirante</option>
+              <option>Particular</option>
+              <option>Escola</option>
+              <option>Igreja</option>
+              <option>Empresa</option>
+              <option>Cooperativa</option>
+              <option>Associação</option>
+              <option>Outro</option>
+            </select>
+          </label>
+          <!-- Campo complementar exibido apenas quando a opção Outro for escolhida. -->
+          <label class="campo-condicional" data-campo-outro-doador hidden>
+            <span>Informe o tipo do doador</span>
+            <input id="outro-tipo-doador" name="outroTipoDoador" type="text" list="lista-tipos-personalizados" placeholder="Ex.: Feira livre">
+          </label>
+          <label>
+            <span>Nome do responsável</span>
+            <input id="nome-responsavel" name="nomeResponsavel" type="text" placeholder="Ex.: Ana" required>
+          </label>
+          <label>
+            <span>Sobrenome do responsável</span>
+            <input id="sobrenome-responsavel" name="sobrenomeResponsavel" type="text" placeholder="Ex.: Souza" required>
+          </label>
+          <label>
+            <span>Contato telefônico</span>
+            <input id="telefone-doador" name="telefoneDoador" type="tel" inputmode="numeric" maxlength="16" placeholder="(43) 9 9999-9999" required>
+          </label>
+          <label>
+            <span>E-mail</span>
+            <input id="email-doador" name="emailDoador" type="email" placeholder="Ex.: contato@mercado.com" required>
+          </label>
+          <label>
+            <span>Cidade</span>
+            <input id="cidade-doador" name="cidadeDoador" type="text" list="lista-cidades" placeholder="Ex.: Londrina" required>
+            <small class="dica-datalist">Sugestões ajudam a evitar cadastros duplicados no relatório.</small>
+          </label>
+          <label>
+            <span>Bairro/Vila</span>
+            <input id="bairro-doador" name="bairroDoador" type="text" list="lista-bairros" placeholder="Ex.: Centro" required>
+            <small class="dica-datalist">Sugestões ajudam a evitar cadastros duplicados no relatório.</small>
+          </label>
+          <button class="botao-formulario" type="submit">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+            Cadastrar doador
+          </button>
+        </form>
+      </section>
+
+      <!-- Lista que exibe os parceiros e permite definir o doador ativo. -->
+      <section class="painel" aria-labelledby="titulo-lista-doadores">
+        <div class="painel-titulo">
+          <div>
+            <p class="secao-etiqueta">Parceiros cadastrados</p>
+            <h2 id="titulo-lista-doadores">Selecione o doador ativo</h2>
+          </div>
+          <span><strong data-total-doadores>0</strong> doadores cadastrados</span>
+        </div>
+        <div class="grade-cadastros" data-lista-doadores>
+          <div class="estado-vazio">
+            <h3>Nenhum doador cadastrado</h3>
+            <p>Cadastre o primeiro parceiro para começar a registrar alimentos.</p>
+          </div>
+        </div>
+      </section>
+    </section>
+    <!-- Aba Pontos de Destino -->
+    <section class="secao-aba" id="section-destinos" data-secao="destinos" hidden>
+      <header class="cabecalho-pagina">
+        <p class="secao-etiqueta">Rede de atendimento</p>
+        <h1>Pontos de Destino</h1>
+        <p>Cadastre os locais que recebem alimentos. O EcoChain considera prioridade, perecibilidade, tipo e capacidade de atendimento para sugerir destinos coerentes.</p>
+      </header>
+
+      <!-- Formulário de pontos de destino -->
+      <section class="painel painel-formulario" aria-labelledby="titulo-formulario-destino">
+        <div class="painel-titulo">
+          <div>
+            <p class="secao-etiqueta">Novo ponto</p>
+            <h2 id="titulo-formulario-destino">Dados do ponto de destino</h2>
+          </div>
+          <span>Todos os campos são obrigatórios</span>
+        </div>
+
+        <form class="formulario-cadastro formulario-destino" id="form-destino">
+          <label>
+            <span>Nome do ponto de destino</span>
+            <input id="nome-destino" name="nomeDestino" type="text" list="lista-nomes-destinos" placeholder="Ex.: Cozinha Comunitária Esperança" required>
+          </label>
+          <label>
+            <span>Tipo</span>
+            <select id="tipo-destino" name="tipoDestino" required>
+              <option value="">Selecione o tipo</option>
+              <option>ONG</option>
+              <option>Escola</option>
+              <option>Cozinha comunitária</option>
+              <option>Banco de alimentos</option>
+              <option>Associação</option>
+              <option>Igreja</option>
+              <option>Centro comunitário</option>
+              <option>Projeto social</option>
+              <option>Outro</option>
+            </select>
+          </label>
+          <!-- Campo complementar exibido apenas quando a opção Outro for escolhida. -->
+          <label class="campo-condicional" data-campo-outro-destino hidden>
+            <span>Informe o tipo do ponto de destino</span>
+            <input id="outro-tipo-destino" name="outroTipoDestino" type="text" list="lista-tipos-personalizados" placeholder="Ex.: Abrigo municipal">
+          </label>
+          <label>
+            <span>Cidade</span>
+            <input id="cidade-destino" name="cidadeDestino" type="text" list="lista-cidades" placeholder="Ex.: Londrina" required>
+            <small class="dica-datalist">Sugestões ajudam a evitar cadastros duplicados no relatório.</small>
+          </label>
+          <label>
+            <span>Bairro/Vila</span>
+            <input id="bairro-destino" name="bairroDestino" type="text" list="lista-bairros" placeholder="Ex.: Vila Verde" required>
+            <small class="dica-datalist">Sugestões ajudam a evitar cadastros duplicados no relatório.</small>
+          </label>
+          <label>
+            <span>Pessoas atendidas</span>
+            <input id="pessoas-destino" name="pessoasDestino" type="number" min="1" step="1" placeholder="Ex.: 120" required>
+          </label>
+          <label>
+            <span>Refeições médias por dia</span>
+            <input id="refeicoes-destino" name="refeicoesDestino" type="number" min="0" step="1" placeholder="Ex.: 200" required>
+          </label>
+          <button class="botao-formulario" type="submit">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+            Cadastrar ponto
+          </button>
+        </form>
+      </section>
+
+      <!-- Lista de pontos cadastrados -->
+      <section class="painel" aria-labelledby="titulo-lista-destinos">
+        <div class="painel-titulo">
+          <div>
+            <p class="secao-etiqueta">Rede disponível</p>
+            <h2 id="titulo-lista-destinos">Pontos de destino cadastrados</h2>
+          </div>
+          <span><strong data-total-destinos>0</strong> pontos cadastrados</span>
+        </div>
+        <div class="grade-cadastros" data-lista-destinos>
+          <div class="estado-vazio">
+            <h3>Nenhum ponto de destino cadastrado</h3>
+            <p>Cadastre locais de atendimento para tornar as sugestões mais inteligentes.</p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- Aba Doação -->
+    <section class="secao-aba" id="section-doacao" data-secao="doacao" hidden>
+      <header class="cabecalho-pagina">
+        <p class="secao-etiqueta">Cadastro responsável</p>
+        <h1>Registrar nova doação</h1>
+        <p>Inclua os alimentos disponíveis. O EcoChain usa a data de vencimento, a categoria e os pontos cadastrados para sugerir uma redistribuição responsável.</p>
+      </header>
+
+      <!-- Doador ativo -->
+      <aside class="aviso-doador" data-aviso-doador>
+        <div>
+          <strong>Nenhum doador ativo selecionado</strong>
+          <p>Cadastre ou selecione um parceiro na aba Doadores antes de registrar alimentos.</p>
+        </div>
+        <button type="button" data-ir-doadores>Selecionar doador</button>
+      </aside>
+
+      <!-- Formulário de doação -->
+      <section class="painel painel-formulario" aria-labelledby="titulo-formulario-doacao">
+        <div class="painel-titulo">
+          <div>
+            <p class="secao-etiqueta">Etapa 1</p>
+            <h2 id="titulo-formulario-doacao">Dados do alimento</h2>
+          </div>
+          <span>Todos os campos são obrigatórios</span>
+        </div>
+
+        <form class="formulario-doacao" id="form-doacao">
+          <label>
+            <span>Nome do alimento</span>
+            <input id="alimento" name="alimento" type="text" list="lista-alimentos" placeholder="Ex.: arroz, leite, banana" required>
+            <small class="dica-datalist">Sugestões ajudam a manter alimentos com a mesma escrita.</small>
+          </label>
+
+          <label>
+            <span>Categoria</span>
+            <select id="categoria" name="categoria" required>
+              <option value="">Selecione uma categoria</option>
+              <option>Hortifruti</option>
+              <option>Carnes</option>
+              <option>Laticínios</option>
+              <option>Padaria</option>
+              <option>Refeições prontas</option>
+              <option>Mercearia</option>
+              <option>Grãos e cereais</option>
+              <option>Enlatados</option>
+              <option>Bebidas</option>
+              <option>Outros</option>
+            </select>
+            <small class="aviso-categoria" data-aviso-categoria hidden></small>
+          </label>
+
+          <label>
+            <span>Quantidade (kg)</span>
+            <input id="quantidade" name="quantidade" type="number" min="0.1" step="0.1" placeholder="Ex.: 10" required>
+          </label>
+
+          <label>
+            <span>Data de vencimento</span>
+            <input id="validade" name="validade" type="date" required>
+          </label>
+
+          <button class="botao-formulario" type="submit">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+            Adicionar à lista
+          </button>
+        </form>
+      </section>
+
+      <!-- Doações a processar -->
+      <section class="painel painel-etapa painel-processamento" aria-labelledby="titulo-lista-pendentes">
+        <div class="painel-titulo">
+          <div>
+            <p class="secao-etiqueta">Etapa 2</p>
+            <h2 id="titulo-lista-pendentes">Doações a processar</h2>
+            <small>Revise os itens pendentes e execute a redistribuição inteligente.</small>
+          </div>
+          <span><strong data-total-pendentes>0</strong> itens pendentes</span>
+        </div>
+
+        <div class="barra-processamento">
+          <button class="botao-processar" type="button" data-processar disabled>
+            Processar Redistribuição
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+          </button>
+        </div>
+
+        <div class="lista-doacoes lista-doacoes-pendentes" data-lista-doacoes-pendentes>
+          <div class="estado-vazio">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V10M18 20V4M6 20v-6M3 20h18" /></svg>
+            <h3>Nenhuma doação pendente</h3>
+            <p>Cadastre um alimento ou processe os itens já adicionados.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Doações cadastradas -->
+      <section class="painel painel-etapa painel-lista" aria-labelledby="titulo-lista-doacoes">
+        <div class="painel-titulo">
+          <div>
+            <p class="secao-etiqueta">Etapa 3</p>
+            <h2 id="titulo-lista-doacoes">Doações cadastradas</h2>
+            <small>Acompanhe todos os alimentos registrados na sessão atual.</small>
+          </div>
+          <span><strong data-total-itens>0</strong> itens na lista</span>
+        </div>
+
+        <div class="lista-doacoes" data-lista-doacoes>
+          <div class="estado-vazio" data-lista-vazia>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V10M18 20V4M6 20v-6M3 20h18" /></svg>
+            <h3>Nenhuma doação adicionada</h3>
+            <p>Use o formulário acima para começar a montar a redistribuição.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Resultado da redistribuição -->
+      <section class="painel painel-etapa painel-resultado" aria-labelledby="titulo-resultado">
+        <div class="painel-titulo">
+          <div>
+            <p class="secao-etiqueta">Etapa 4</p>
+            <h2 id="titulo-resultado">Informativo da Redistribuição</h2>
+            <small>Veja como o sistema classificou os alimentos por prioridade.</small>
+          </div>
+        </div>
+        <div class="resultado-conteudo" data-resultado>
+          <p>Cadastre os alimentos e processe a redistribuição para visualizar o resumo.</p>
+        </div>
+      </section>
+    </section>
+
+    <!-- Aba Relatório -->
+    <section class="secao-aba" id="section-relatorio" data-secao="relatorio" hidden>
+      <header class="relatorio-hero">
+        <div class="relatorio-hero-texto">
+          <p class="secao-etiqueta">Acompanhamento EcoChain</p>
+          <h1>Impacto da redistribuição</h1>
+          <p>Os dados abaixo são gerados pela simulação de doadores, pontos de destino e alimentos cadastrados. A leitura mostra o que foi salvo, onde a rede alcançou pessoas e quais itens exigem conferência.</p>
+        </div>
+
+        <article class="relatorio-destaque">
+          <span>Alimentos salvos</span>
+          <strong><b data-relatorio="alimentosSalvos">0</b> kg</strong>
+          <p>Total redirecionado com destino responsável.</p>
+        </article>
+      </header>
+
+      <!-- Indicadores do relatório -->
+      <section class="dashboard-grade" aria-label="Estatísticas consolidadas">
+        <article class="dashboard-card">
+          <span>Pessoas alcançadas</span>
+          <strong data-relatorio="pessoasAlcancadas">0</strong>
+          <p>Capacidade total dos pontos cadastrados.</p>
+        </article>
+        <article class="dashboard-card">
+          <span>Doações processadas</span>
+          <strong data-relatorio="doacoesProcessadas">0</strong>
+          <p>Itens com destino sugerido.</p>
+        </article>
+        <article class="dashboard-card dashboard-card-atencao">
+          <span>Itens em atenção</span>
+          <strong data-relatorio="itensAtencao">0</strong>
+          <p>Validade expirada exige conferência, sem redistribuição direta.</p>
+        </article>
+        <article class="dashboard-card">
+          <span>Cidades atendidas</span>
+          <strong data-relatorio="cidadesCadastradas">0</strong>
+          <p>Municípios presentes na rede simulada.</p>
+        </article>
+        <article class="dashboard-card">
+          <span>Bairros/Vilas atendidos</span>
+          <strong data-relatorio="bairrosCadastrados">0</strong>
+          <p>Comunidades conectadas pela plataforma.</p>
+        </article>
+        <article class="dashboard-card dashboard-card-rede">
+          <span>Rede cadastrada</span>
+          <strong><b data-relatorio="doadoresCadastrados">0</b>/<b data-relatorio="pontosDestino">0</b></strong>
+          <p>Doadores e pontos de destino disponíveis.</p>
+        </article>
+      </section>
+
+      <!-- Estado vazio do relatório -->
+      <section class="relatorio-vazio" data-relatorio-vazio aria-label="Como gerar indicadores no relatório">
+        <p>Cadastre um doador, um ponto de destino e uma doação para gerar indicadores de impacto.</p>
+        <div>
+          <span>Cadastrar parceiro</span>
+          <span>Registrar destino</span>
+          <span>Informar alimento</span>
+          <span>Processar redistribuição</span>
+          <span>Ver impacto</span>
+        </div>
+      </section>
+
+      <!-- Dashboard visual -->
+      <section class="dashboard-analitico" aria-label="Gráficos analíticos da rede EcoChain">
+        <article class="grafico-card grafico-prioridades">
+          <div class="grafico-cabecalho">
+            <div>
+              <p class="secao-etiqueta">Distribuição</p>
+              <h2>Prioridade por validade</h2>
+            </div>
+            <span>Itens expirados entram em atenção e não seguem para consumo direto.</span>
+          </div>
+          <div class="grafico-rosca-area">
+            <div class="prioridades-resumo" data-grafico-prioridades aria-label="Resumo das prioridades processadas">
+              <div>
+                <strong data-total-prioridades>0</strong>
+                <span>itens</span>
+              </div>
+            </div>
+            <div class="prioridades-barras" data-legenda-prioridades></div>
+          </div>
+        </article>
+
+        <article class="grafico-card">
+          <div class="grafico-cabecalho">
+            <div>
+              <p class="secao-etiqueta">Categorias</p>
+              <h2>Doações por categoria</h2>
+              <small>Mostra quais grupos de alimentos aparecem mais na simulação.</small>
+            </div>
+          </div>
+          <div class="barras-verticais" data-grafico-categorias></div>
+        </article>
+
+        <article class="grafico-card">
+          <div class="grafico-cabecalho">
+            <div>
+              <p class="secao-etiqueta">Parceiros</p>
+              <h2>Tipos de doadores</h2>
+              <small>Ajuda a entender quem sustenta a rede de doação.</small>
+            </div>
+          </div>
+          <div class="barras-horizontais" data-grafico-doadores></div>
+        </article>
+
+        <article class="grafico-card">
+          <div class="grafico-cabecalho">
+            <div>
+              <p class="secao-etiqueta">Abrangência</p>
+              <h2>Rede por localidade</h2>
+              <small>Mostra onde a rede simulada concentra maior alcance territorial.</small>
+            </div>
+          </div>
+          <div class="localidades-grade">
+            <div>
+              <strong data-total-cidades>0</strong>
+              <span>Cidades</span>
+              <p data-lista-cidades>Nenhuma cidade cadastrada.</p>
+            </div>
+            <div>
+              <strong data-total-bairros>0</strong>
+              <span>Bairros/Vilas</span>
+              <p data-lista-bairros>Nenhum bairro ou vila cadastrado.</p>
+            </div>
+          </div>
+          <div class="localidades-detalhadas" data-localidades-detalhadas>
+            <div class="estado-vazio">
+              <h3>Nenhuma localidade detalhada</h3>
+              <p>Cadastre doadores e pontos de destino para visualizar cidades, bairros e parceiros.</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Histórico de redistribuições -->
+      <section class="painel painel-historico" aria-labelledby="titulo-historico">
+        <div class="painel-titulo">
+          <div>
+            <p class="secao-etiqueta">Movimentações recentes</p>
+            <h2 id="titulo-historico">Caminhos percorridos pelos alimentos</h2>
+          </div>
+          <span>Linha do tempo das decisões processadas</span>
+        </div>
+        <div class="tabela-container">
+          <table class="tabela-historico">
+            <thead>
+              <tr>
+                <th>Alimento</th>
+                <th>Instituição doadora</th>
+                <th>Quantidade</th>
+                <th>Vencimento</th>
+                <th>Status</th>
+                <th>Destino conectado</th>
+              </tr>
+            </thead>
+            <tbody data-historico>
+              <tr class="linha-vazia">
+                <td colspan="6">Nenhuma redistribuição foi processada até o momento.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- Modal de filtro -->
+  <div class="modal-filtro-overlay" data-modal-filtro hidden>
+    <section class="modal-filtro" role="dialog" aria-modal="true" aria-labelledby="titulo-filtro-prioridade">
+      <button class="modal-filtro-fechar" type="button" data-fechar-modal-filtro aria-label="Fechar filtro de prioridade">&times;</button>
+      <header class="modal-filtro-cabecalho">
+        <p class="secao-etiqueta">Leitura detalhada</p>
+        <h2 id="titulo-filtro-prioridade" data-titulo-filtro-prioridade>Doações filtradas</h2>
+        <span data-contagem-filtro-prioridade>0 itens encontrados</span>
+      </header>
+      <div class="lista-filtro-prioridade" data-lista-filtro-prioridade>
+        <div class="estado-vazio">
+          <h3>Nenhuma doação encontrada para este filtro.</h3>
+          <p>Processe a redistribuição ou escolha outra prioridade.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Modal Saiba Mais -->
+  <div class="modal-overlay" data-modal-saiba-mais hidden>
+    <section class="modal-saiba-mais" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-saiba-mais">
+      <button class="modal-fechar" type="button" data-fechar-modal aria-label="Fechar informações sobre o EcoChain">&times;</button>
+      <div class="modal-progresso" aria-hidden="true"><span data-modal-progresso></span></div>
+
+      <header class="modal-hero" style="--imagem-modal: url('assets/images/hero-planeta.png')">
+        <div>
+          <p class="secao-etiqueta">Da perda ao impacto</p>
+          <h2 id="titulo-modal-saiba-mais">A jornada EcoChain</h2>
+          <strong class="modal-hero-frase">Tecnologia, alimento e comunidade na mesma corrente.</strong>
+          <p>Uma simulação educativa de uma rede inteligente de redistribuição de alimentos. O projeto usa HTML, CSS e JavaScript para mostrar como informação, tempo e destino podem reduzir desperdícios.</p>
+          <div class="modal-hero-metricas" aria-label="Pilares do EcoChain">
+            <span>Controle de validade</span>
+            <span>Destino responsável</span>
+            <span>Impacto visível</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="modal-apresentacao">
+        <article class="modal-cena modal-cena-horizontal modal-cena-clara">
+          <div class="modal-cena-conteudo">
+            <p class="modal-numero">01</p>
+            <h3>O problema que queremos resolver</h3>
+            <p>Alimentos próprios para consumo podem ser descartados quando não existe controle de validade, organização de estoque ou conexão rápida com pontos de destino. O EcoChain transforma esse cenário em uma jornada simples: identificar, classificar e encaminhar.</p>
+            <ul class="modal-lista">
+              <li>Tempo de validade passa a ser informação central.</li>
+              <li>Doadores e destinos entram em uma mesma rede visual.</li>
+              <li>Cada decisão fica registrada para apresentação e análise.</li>
+            </ul>
+          </div>
+          <figure class="modal-visual">
+            <div class="modal-problema-css" role="img" aria-label="Caixas de alimentos e relógio representando controle de validade">
+              <span class="caixa caixa-um"></span>
+              <span class="caixa caixa-dois"></span>
+              <span class="caixa caixa-tres"></span>
+              <span class="relogio-validade"></span>
+            </div>
+          </figure>
+        </article>
+
+        <article class="modal-cena modal-cena-fluxo modal-cena-forte">
+          <div class="modal-cena-conteudo">
+            <p class="modal-numero">02</p>
+            <h3>Como funciona na prática</h3>
+            <p>A redistribuição é simulada como uma trilha de decisão. Cada etapa mostra que o alimento não “some” do sistema: ele avança por regras claras até chegar a um destino sugerido.</p>
+          </div>
+          <div class="fluxo-tecnologico" aria-label="Linha do tempo da redistribuição EcoChain">
+            <article>
+              <span>01</span>
+              <strong>Doador informa alimentos</strong>
+              <p>Instituição ativa registra alimento, categoria, quantidade e vencimento.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <strong>Sistema calcula prioridade</strong>
+              <p>Validade e perecibilidade definem a urgência da redistribuição.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <strong>Alimento é classificado</strong>
+              <p>Itens expirados entram em atenção e não seguem direto para consumo.</p>
+            </article>
+            <article>
+              <span>04</span>
+              <strong>Destino adequado é sugerido</strong>
+              <p>Bairro, cidade, volume, capacidade e tipo da instituição são comparados.</p>
+            </article>
+            <article>
+              <span>05</span>
+              <strong>Resultado aparece no relatório</strong>
+              <p>A banca visualiza impacto, histórico e indicadores da rede simulada.</p>
+            </article>
+          </div>
+          <aside class="modal-slogan-fluxo" aria-label="Síntese da etapa de funcionamento">
+            <span>Chegamos onde somos necessários.</span>
+            <p>O sistema conecta alimento, tempo, doador e destino em uma decisão explicável.</p>
+          </aside>
+        </article>
+
+        <article class="modal-cena modal-cena-impacto modal-cena-media">
+          <div class="modal-cena-conteudo">
+            <p class="modal-numero">03</p>
+            <h3>Impacto social e ambiental</h3>
+            <p>O EcoChain atua em dois lados do mesmo problema: aproxima alimentos de quem pode receber e reduz o desperdício dos recursos usados para produzir, transportar e armazenar.</p>
+          </div>
+          <div class="impacto-duplo">
+            <article>
+              <span>Social</span>
+              <strong>Alcance comunitário</strong>
+              <p>Pontos de destino cadastrados indicam sua capacidade de atendimento, permitindo visualizar quantas pessoas a rede pode alcançar.</p>
+            </article>
+            <article>
+              <span>Ambiental</span>
+              <strong>Menos descarte</strong>
+              <p>Quando o alimento encontra destino antes de expirar, também são valorizados água, energia, solo, transporte e trabalho usados na produção.</p>
+            </article>
+          </div>
+          <aside class="impacto-visual-css" aria-label="Relação entre alimento, comunidade, redução de desperdício e meio ambiente">
+            <span>Alimento aproveitado</span>
+            <i></i>
+            <span>Comunidade atendida</span>
+            <i></i>
+            <span>Menos desperdício</span>
+            <i></i>
+            <span>Meio ambiente protegido</span>
+          </aside>
+        </article>
+
+        <article class="modal-cena modal-cena-horizontal modal-cena-seguranca modal-cena-clara">
+          <div class="modal-cena-conteudo">
+            <p class="modal-numero">04</p>
+            <h3>Segurança e responsabilidade</h3>
+            <p>A plataforma não incentiva doar qualquer alimento de qualquer jeito. O sistema diferencia itens próximos do vencimento, alimentos perecíveis e produtos com validade expirada.</p>
+            <div class="seguranca-pontos">
+              <span>Validade expirada → conferência obrigatória</span>
+              <span>Alta perecibilidade → prioridade elevada</span>
+              <span>Destino sugerido → decisão explicada</span>
+            </div>
+          </div>
+          <aside class="seguranca-visual-css" aria-label="Validade, conferência e decisão segura antes da redistribuição">
+            <span class="visual-calendario">Validade</span>
+            <span class="visual-alerta">Atenção</span>
+            <span class="visual-escudo">Conferência</span>
+            <span class="visual-check">Decisão segura</span>
+          </aside>
+        </article>
+
+        <article class="modal-cena modal-cena-legislacao modal-cena-forte">
+          <div class="modal-cena-conteudo">
+            <p class="modal-numero">05</p>
+            <h3>Quando uma ideia local conversa com metas globais</h3>
+            <p>Por trás de cada alimento reaproveitado existe uma ideia maior: produzir, consumir e cuidar melhor. É esse caminho que aproxima o EcoChain dos Objetivos de Desenvolvimento Sustentável, as metas globais propostas pela ONU para orientar ações sociais, ambientais e econômicas.</p>
+            <p>Na prática, o projeto se conecta especialmente ao ODS 2, Fome Zero e Agricultura Sustentável, e ao ODS 12, Consumo e Produção Responsáveis, porque trata de alimento, desperdício, organização e cuidado com a comunidade.</p>
+            <p>No Brasil, a Lei nº 15.224/2025 institui a Política Nacional de Combate à Perda e ao Desperdício de Alimentos. Essa política reforça a importância de reduzir perdas, combater desperdício, incentivar doações responsáveis e melhorar o aproveitamento dos alimentos.</p>
+          </div>
+          <div class="ods-painel ods-painel-textual" aria-label="Resumo de ODS e legislação ligados ao EcoChain">
+            <span><b>ODS 2</b> Fome Zero e Agricultura Sustentável</span>
+            <span><b>ODS 12</b> Consumo e Produção Responsáveis</span>
+            <span><b>Lei nº 15.224/2025</b> Política Nacional de Combate à Perda e ao Desperdício de Alimentos</span>
+          </div>
+        </article>
+
+        <article class="modal-cena modal-cena-escola modal-cena-media">
+          <div class="modal-cena-conteudo">
+            <p class="modal-numero">06</p>
+            <h3>Onde essa ideia nasce</h3>
+            <p>O EcoChain nasce a partir de um olhar escolar e comunitário ligado ao Colégio Estadual do Campo Terezinha Ladir de Oliveira, em Charqueada de Baixo, Imbaú/PR. A proposta parte da realidade de uma escola do campo, onde educação, território e responsabilidade social caminham juntos.</p>
+            <p>Mais do que um espaço de aprendizagem, o colégio representa presença, cuidado e compromisso com a formação dos estudantes. A atuação dos professores e da equipe escolar fortalece uma educação próxima da comunidade, valorizando conhecimento, responsabilidade social e desenvolvimento local.</p>
+            <p>Por isso, o EcoChain não surge como uma operação oficial implantada, mas como uma simulação educativa conectada ao território, à escola pública, ao campo e ao cuidado com as pessoas.</p>
+          </div>
+          <aside class="escola-svg-wrap" aria-label="Ilustração vetorial inspirada na fachada do Colégio Estadual do Campo Terezinha Ladir de Oliveira">
+            <svg class="escola-svg" viewBox="0 0 620 420" role="img" aria-labelledby="titulo-svg-escola desc-svg-escola">
+              <title id="titulo-svg-escola">Ilustração estilizada de uma escola do campo</title>
+              <desc id="desc-svg-escola">Fachada vetorial autoral com prédio térreo, telhado inclinado, rampa acessível, guarda-corpo, árvore e céu aberto.</desc>
+              <defs>
+                <linearGradient id="ceuEscola" x1="0" x2="0" y1="0" y2="1">
+                  <stop offset="0" stop-color="#6db8ff" stop-opacity=".95" />
+                  <stop offset=".62" stop-color="#dff3ff" stop-opacity=".72" />
+                  <stop offset="1" stop-color="#eef8e8" stop-opacity="0" />
+                </linearGradient>
+                <linearGradient id="paredeEscola" x1="0" x2="1">
+                  <stop offset="0" stop-color="#f5f7f1" />
+                  <stop offset="1" stop-color="#d9ded6" />
+                </linearGradient>
+                <linearGradient id="gramaEscola" x1="0" x2="1">
+                  <stop offset="0" stop-color="#d9f2c7" />
+                  <stop offset="1" stop-color="#7fb15a" />
+                </linearGradient>
+                <filter id="sombraEscola" x="-20%" y="-20%" width="140%" height="140%">
+                  <feDropShadow dx="0" dy="14" stdDeviation="15" flood-color="#003e1b" flood-opacity=".18" />
+                </filter>
+              </defs>
+
+              <rect width="620" height="420" rx="32" fill="url(#ceuEscola)" />
+              <path d="M0 318C92 286 160 294 238 314c88 22 154 4 230-18 64-18 112-12 152 8v116H0Z" fill="url(#gramaEscola)" opacity=".88" />
+              <path d="M34 89c54-20 102-19 144 1M398 74c48-19 95-18 139 1M210 55c66-22 131-18 194 14" fill="none" stroke="#f5fbff" stroke-width="12" stroke-linecap="round" opacity=".82" />
+
+              <g class="svg-arvore" opacity=".96">
+                <path d="M116 311c10-62 8-117-8-165" fill="none" stroke="#3d5d31" stroke-width="12" stroke-linecap="round" />
+                <path d="M98 178c-54-15-72 34-43 62 26 25 79 10 84-29 42 16 84-9 82-45-2-47-72-56-98-16-5-31-40-45-66-28-31 21-22 62 41 56Z" fill="#3e6e36" />
+                <path d="M86 180c36 12 71 11 109-7M83 225c34-9 61-21 85-44" fill="none" stroke="#86b86b" stroke-width="5" stroke-linecap="round" opacity=".5" />
+              </g>
+
+              <g class="svg-escola-predio" filter="url(#sombraEscola)">
+                <path d="M206 144 378 108 572 148 548 171 377 139 226 169Z" fill="#2f342f" />
+                <path d="M206 169h342v116H206Z" fill="url(#paredeEscola)" />
+                <path d="M206 238h342v47H206Z" fill="#838a81" opacity=".72" />
+                <path d="M226 184h118v72H226Z" fill="#edf1ec" stroke="#c8d0c7" />
+                <path d="M382 182h72v103h-72Z" fill="#1f332a" />
+                <path d="M466 190h45v35h-45Z" fill="#e9eee8" stroke="#c5cec4" />
+                <circle cx="489" cy="207" r="12" fill="#6d7770" />
+                <path d="M244 199h82M244 217h82M244 235h82" stroke="#c8d0c7" stroke-width="3" />
+                <path d="M206 169 378 139 548 171" fill="none" stroke="#555c55" stroke-width="5" stroke-linejoin="round" />
+              </g>
+
+              <g class="svg-rampa">
+                <path d="M251 286 424 286 341 350 137 350Z" fill="#eee3cf" />
+                <path d="M145 348 345 348M170 328 374 328M198 308 399 308" stroke="#d6c8ae" stroke-width="3" opacity=".7" />
+                <path d="M151 292v53M189 282v63M227 276v67M265 272v68" stroke="#1e2f2a" stroke-width="5" stroke-linecap="round" />
+                <path d="M137 300c62-8 128-17 193-31M137 322c63-8 128-16 195-31" fill="none" stroke="#1e2f2a" stroke-width="5" stroke-linecap="round" />
+              </g>
+
+              <g class="svg-bicicleta" transform="translate(405 262)">
+                <circle cx="0" cy="26" r="18" fill="none" stroke="#26352e" stroke-width="5" />
+                <circle cx="58" cy="26" r="18" fill="none" stroke="#26352e" stroke-width="5" />
+                <path d="M0 26 23 1l19 25H0m42 0 16-25M23 1h25M23 1l-8-14" fill="none" stroke="#26352e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+              </g>
+
+              <g class="svg-folhas-topo" opacity=".88">
+                <path d="M345 21c38 12 48 36 29 73-31-14-39-40-29-73Z" fill="#78b957" />
+                <path d="M374 94c-2-31-11-53-29-73" fill="none" stroke="#356b34" stroke-width="4" stroke-linecap="round" />
+                <path d="M380 30c25 3 36 18 30 45-23-5-34-20-30-45Z" fill="#9bd86e" />
+              </g>
+            </svg>
+          </aside>
+        </article>
+
+        <article class="modal-cena modal-cena-final modal-cena-forte">
+          <figure>
+            <img src="assets/images/hero-planeta.png" alt="Planeta e folhas representando sustentabilidade e tecnologia">
+          </figure>
+          <p class="modal-numero">07</p>
+          <h3>Quando a escola olha para a comunidade, a tecnologia ganha propósito.</h3>
+          <p>O EcoChain é um projeto front-end, mas representa uma ideia concreta: usar tecnologia simples para organizar dados, reduzir desperdícios e equilibrar produção de alimentos com cuidado ambiental.</p>
+          <p class="fecho-institucional">Uma ideia simples para um problema urgente.</p>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <!-- Datalists -->
+  <datalist id="lista-cidades"></datalist>
+  <datalist id="lista-bairros"></datalist>
+  <datalist id="lista-alimentos"></datalist>
+  <datalist id="lista-nomes-doadores"></datalist>
+  <datalist id="lista-nomes-destinos"></datalist>
+  <datalist id="lista-tipos-personalizados"></datalist>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <div class="rodape-conteudo">
+      <div class="rodape-marca">
+        <a class="rodape-logo" href="#inicio" aria-label="EcoChain - voltar ao início">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M14 18 9 23a5 5 0 0 1-7-7l5-5a5 5 0 0 1 7 0" />
+            <path d="m18 14 5-5a5 5 0 0 1 7 7l-5 5a5 5 0 0 1-7 0" />
+            <path d="m11 21 10-10" />
+            <path class="folha-rodape" d="M12 13C11 6 15 2 23 2c0 7-4 11-11 11Z" />
+          </svg>
+          <span><strong><b>Eco</b>Chain</strong><small>Conectando alimentos, transformando vidas.</small></span>
+        </a>
+        <p>Tecnologia e solidariedade para reduzir o desperdício de alimentos e aproximar quem pode doar de quem precisa receber.</p>
+      </div>
+
+      <div class="rodape-coluna">
+        <h3>Navegue</h3>
+        <a href="#inicio">Início</a>
+        <a href="#doadores">Doadores</a>
+        <a href="#destinos">Pontos de Destino</a>
+        <a href="#doacao">Doação</a>
+        <a href="#relatorio">Relatório de impacto</a>
+      </div>
+
+      <div class="rodape-coluna">
+        <h3>Projeto</h3>
+        <a href="#saiba-mais" data-abrir-modal>Sobre o EcoChain</a>
+        <a href="#saiba-mais" data-abrir-modal>Como funciona</a>
+        <a href="#relatorio">Indicadores</a>
+      </div>
+
+      <div class="rodape-coluna rodape-institucional">
+        <h3>Iniciativa educacional</h3>
+        <p>Projeto desenvolvido para o Agrinho 2026, unindo inovação, sustentabilidade e responsabilidade social.</p>
+        <span class="selo-agrinho">Agrinho <b>2026</b></span>
+      </div>
+    </div>
+
+    <div class="rodape-base">
+      <p>© <span data-ano-atual></span> EcoChain. Projeto educacional desenvolvido com propósito.</p>
+      <p>Feito com consciência ambiental.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
